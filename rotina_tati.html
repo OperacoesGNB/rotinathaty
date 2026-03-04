@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Procedimento de Limpeza - Coram Deo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        
+        /* Força a impressão de cores de fundo */
+        * {
+            -webkit-print-color-adjust: exact !important;
+            print-color-adjust: exact !important;
+        }
+
+        @media print {
+            .no-print { display: none; }
+            body { background: white; }
+            .page-break { page-break-before: always; }
+            .shadow-2xl { box-shadow: none !important; }
+        }
+        .header-gradient {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+        }
+        .accent-border { border-left: 4px solid #3b82f6; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased p-4 md:p-8">
+
+    <div class="max-w-6xl mx-auto bg-white shadow-2xl rounded-xl overflow-hidden border border-gray-200">
+        
+        <!-- Header / Cabeçalho -->
+        <header class="header-gradient text-white p-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                <div class="text-center md:text-left">
+                    <h1 class="text-3xl font-bold tracking-tight">Coram Deo</h1>
+                    <p class="text-blue-100 opacity-90">Gestão de Higienização e Conservação</p>
+                </div>
+                <div class="bg-white/10 p-4 rounded-lg backdrop-blur-sm border border-white/20 text-center min-w-[250px]">
+                    <h2 class="text-xl font-semibold uppercase tracking-widest text-white">Rotina Operacional</h2>
+                    <p class="text-sm font-light mt-1 text-blue-100">Unidade: Icaraí I</p>
+                </div>
+            </div>
+        </header>
+
+        <!-- Identificação e Coordenadoria -->
+        <section class="p-6 border-b border-gray-100 grid grid-cols-1 md:grid-cols-3 gap-6 bg-blue-50/30">
+            <div class="accent-border pl-4">
+                <p class="text-xs uppercase text-gray-500 font-bold">Colaboradora</p>
+                <p class="text-lg font-semibold text-gray-800">Thatyane Cardoso</p>
+            </div>
+            <div class="accent-border pl-4">
+                <p class="text-xs uppercase text-gray-500 font-bold">Horário de Trabalho</p>
+                <p class="text-lg font-semibold text-gray-800">09:30 às 19:18 <span class="text-sm font-normal text-gray-500">(Almoço: 13h - 14h)</span></p>
+            </div>
+        </section>
+
+        <!-- Rotina Semanal (Ações de Fundo) -->
+        <section class="p-6">
+            <h3 class="text-lg font-bold text-blue-900 mb-4 flex items-center gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                    <path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd" />
+                </svg>
+                Cronograma de Rotinas Especiais (Semanal)
+            </h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="bg-gray-50 p-3 rounded-lg border border-gray-200">
+                    <span class="block text-blue-700 font-bold text-xs uppercase">2ª Feira</span>
+                    <span class="text-sm">Limpeza técnica de vidros </span>
+                </div>
+                <div class="bg-gray-50 p-3 rounded-lg border border-gray-200">
+                    <span class="block text-blue-700 font-bold text-xs uppercase">3ª Feira</span>
+                    <span class="text-sm">Remoção de teias/sujidades aéreas<br>Limpeza da grade da escada</span>
+                </div>
+                <div class="bg-gray-50 p-3 rounded-lg border border-gray-200">
+                    <span class="block text-blue-700 font-bold text-xs uppercase">4ª Feira</span>
+                    <span class="text-sm">Limpeza técnica de vidros</span>
+                </div>
+                <div class="bg-gray-50 p-3 rounded-lg border border-gray-200">
+                    <span class="block text-blue-700 font-bold text-xs uppercase">5ª Feira</span>
+                    <span class="text-sm">Lavação de lixeiras e rodapés</span>
+                </div>
+                
+            </div>
+        </section>
+
+        <!-- Planilha Operacional -->
+        <section class="p-6 overflow-x-auto">
+            <h3 class="text-lg font-bold text-blue-900 mb-4 flex items-center gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd" />
+                </svg>
+                Planilha Operacional Diária
+            </h3>
+            <table class="w-full text-left border-collapse min-w-[1000px]">
+                <thead>
+                    <tr class="bg-gray-800 text-white text-xs uppercase tracking-wider">
+                        <th class="p-3 border border-gray-700">Horário</th>
+                        <th class="p-3 border border-gray-700">Setor</th>
+                        <th class="p-3 border border-gray-700">Procedimento / Produtos</th>
+                        <th class="p-3 border border-gray-700">Equipamento</th>
+                        <th class="p-3 border border-gray-700">Técnica Profissional</th>
+                    </tr>
+                </thead>
+                <tbody class="text-sm">
+
+                    <!-- Salas G2A e G2B -->
+                    <tr class="border-b bg-gray-50/50 hover:bg-gray-50">
+                        <td class="p-3 font-semibold text-blue-800 whitespace-nowrap">09:30 - 10:10</td>
+                        <td class="p-3 font-medium text-gray-700">Salas G2A e G2B<br><span class="text-xs text-gray-500">(3º andar)</span></td></td>
+                        <td class="p-3">Mobiliário, Brinquedos, Peitoris e Janelas.<br><span class="text-xs italic text-blue-600 font-medium">Álcool 70%, Solução Detergente, Multiuso e Desinfetante</span></td>
+                        <td class="p-3">Vassoura, Rodo, Pulverizador, Balde, Pano microfibra <span class="text-xs text-blue-600 font-bold">AZUL</span>, <br>Esponja <span class="text-xs text-blue-600 font-bold">AZUL</span> e Pano de Chão (alvejado)</td>
+                        <td class="p-3 text-xs italic">Limpeza do mobiliario e brinquedos com pano de microfibra e solução de alcool 70%.<br>Limpeza dos peitoris e janelas com multiuso.<br>Varredura úmidacom pano de chão, com aplicação de multiuso.</td>
+                    </tr>
+
+                    <!-- Salas G2C e G2D -->
+                    <tr class="border-b bg-gray-50/50 hover:bg-gray-50">
+                        <td class="p-3 font-semibold text-blue-800 whitespace-nowrap">10:10 - 10:30</td>
+                        <td class="p-3 font-medium text-gray-700">Salas G2C e G2D<br><span class="text-xs text-gray-500">(3º andar)</span></td></td>
+                        <td class="p-3">Mobiliário, Brinquedos, Peitoris e Janelas.<br><span class="text-xs italic text-blue-600 font-medium">Álcool 70%, Solução Detergente, Multiuso e Desinfetante</span></td>
+                        <td class="p-3">Vassoura, Rodo, Pulverizador, Balde, Pano microfibra <span class="text-xs text-blue-600 font-bold">AZUL</span>, <br>Esponja <span class="text-xs text-blue-600 font-bold">AZUL</span> e Pano de Chão (alvejado)</td>
+                        <td class="p-3 text-xs italic">Limpeza do mobiliario e brinquedos com pano de microfibra e solução de alcool 70%.<br>Limpeza dos peitoris e janelas com multiuso.<br>Varredura úmida com pano de chão, com aplicação de multiuso.</td>
+                    </tr>
+
+                    <!-- Banheiros Corredor -->
+                    <tr class="border-b bg-gray-50/50 hover:bg-gray-50">
+                        <td class="p-3 font-semibold text-blue-800 whitespace-nowrap">10:50 - 11:20</td>
+                        <td class="p-3 font-medium text-gray-700">Banheiros Corredor<br><span class="text-xs text-gray-500">(3º andar)</span></td></td>
+                        <td class="p-3">Louças, Metais, Espelho, Azuleijos e Box.<br><span class="text-xs italic text-blue-600 font-medium">Solução Detergente, Multiuso e Desinfetante</span></td>
+                        <td class="p-3">Vassoura, Rodo, Pulverizador, Balde,<br>Pano microfibra <span class="text-xs text-yellow-400 font-bold">AMARELO</span> e <span class="text-xs text-green-600 font-bold">VERDE</span>, <br>Esponja <span class="text-xs text-yellow-400 font-bold">AMARELO</span> e <span class="text-xs text-green-600 font-bold">VERDE</span>,<br>Pano de Chão (alvejado) e Placa sinalizadora</td>
+                        <td class="p-3 text-xs italic">Limpeza de pias, bancadas e torneiras com solução de multiuso.<br>Limpeza do espelho.<br>Limpeza dos azuleijos, box e vasos sanitários com solução desinfetante.</td>
+                    </tr>
+
+                    <!-- Corredor, Hall e Escada -->
+                    <tr class="border-b bg-gray-50/50 hover:bg-gray-50">
+                        <td class="p-3 font-semibold text-blue-800 whitespace-nowrap">11:20 - 11:40</td>
+                        <td class="p-3 font-medium text-gray-700">Corredor, Hall e Escada<br><span class="text-xs text-gray-500">(3º andar)</span></td></td>
+                        <td class="p-3">Mobiliário, Estante, Guarda-corpo e Janelas.<br><span class="text-xs italic text-blue-600 font-medium">Solução Multiuso, detergente e desinfetante</span></td>
+                        <td class="p-3">Vassoura, Rodo, Pulverizador, Balde,<br>Pano microfibra <span class="text-xs text-blue-600 font-bold">AZUL</span>,<br>Pano de Chão (alvejado) e Placa sinalizadora</td>
+                        <td class="p-3 text-xs italic">Varredura úmida com pano de chão e finalização com desinfetante.<br>Remoção de poeira de mobiliário e estante.<br>Remoção de poeira e limpeza de guarda-corpo com multiuso.<br>.</td>
+                    </tr>
+
+                    <!-- Sala Multimeios -->
+                    <tr class="border-b bg-gray-50/50 hover:bg-gray-50">
+                        <td class="p-3 font-semibold text-blue-800 whitespace-nowrap">11:40 - 12:00</td>
+                        <td class="p-3 font-medium text-gray-700">Sala Multimeios<br><span class="text-xs text-gray-500">(4º andar)</span></td></td>
+                        <td class="p-3">Mobiliário, Brinquedos, Peitoris, Janelas e Espelho.<br><span class="text-xs italic text-blue-600 font-medium">Álcool 70%, Solução Detergente, Multiuso e Desinfetante</span></td>
+                        <td class="p-3">Vassoura, Rodo, Pulverizador, Balde, Pano microfibra <span class="text-xs text-blue-600 font-bold">AZUL</span>, <br>Esponja <span class="text-xs text-blue-600 font-bold">AZUL</span> e Pano de Chão (alvejado)</td>
+                        <td class="p-3 text-xs italic">Limpeza do mobiliario e brinquedos com pano de microfibra e solução de alcool 70%.<br>Limpeza dos peitoris e janelas com multiuso.<br>Varredura úmida com pano de chão, com aplicação de multiuso.<br>Limpeza do espelho.</td>
+                    </tr>
+
+                    <!-- Banheiros -->
+                    <tr class="border-b bg-gray-50/50 hover:bg-gray-50">
+                        <td class="p-3 font-semibold text-blue-800 whitespace-nowrap">12:00 - 12:25</td>
+                        <td class="p-3 font-medium text-gray-700">Banheiros<br><span class="text-xs text-gray-500">(4º andar)</span></td></td>
+                        <td class="p-3">Louças, Metais, Espelho, Azuleijos e Box.<br><span class="text-xs italic text-blue-600 font-medium">Solução Detergente, Multiuso e Desinfetante</span></td>
+                        <td class="p-3">Vassoura, Rodo, Pulverizador, Balde,<br>Pano microfibra <span class="text-xs text-yellow-400 font-bold">AMARELO</span> e <span class="text-xs text-green-600 font-bold">VERDE</span>, <br>Esponja <span class="text-xs text-yellow-400 font-bold">AMARELO</span> e <span class="text-xs text-green-600 font-bold">VERDE</span>,<br>Pano de Chão (alvejado) e Placa sinalizadora</td>
+                        <td class="p-3 text-xs italic">Limpeza de pias, bancadas e torneiras com solução de multiuso.<br>Limpeza do espelho.<br>Limpeza dos azuleijos, box e vasos sanitários com solução desinfetante.</td>
+                    </tr>
+
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Rodapé / Protocolos Técnicos -->
+        <footer class="p-6 bg-gray-900 text-gray-400 grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div>
+                <h4 class="text-white font-bold mb-3 uppercase text-xs tracking-widest italic border-b border-gray-700 pb-2">Mapa de Cores (BIOSSEGURANÇA)</h4>
+                <div class="space-y-2 text-xs">
+                    <div class="flex items-center gap-3"><div class="w-4 h-4 bg-blue-500 rounded-sm shadow-[0_0_0_1px_rgba(255,255,255,0.2)]"></div> <span><b>AZUL:</b> Mobiliário, salas e áreas administrativas.</span></div>
+                    <div class="flex items-center gap-3"><div class="w-4 h-4 bg-yellow-400 rounded-sm shadow-[0_0_0_1px_rgba(255,255,255,0.2)]"></div> <span><b>AMARELO:</b> Pias, metais e bancadas de banheiro.</span></div>
+                    <div class="flex items-center gap-3"><div class="w-4 h-4 bg-green-600 rounded-sm shadow-[0_0_0_1px_rgba(255,255,255,0.2)]"></div> <span><b>VERDE:</b> Exclusivo Vasos Sanitários, Mictórios e Boxes.</span></div>
+                    
+                </div>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-3 uppercase text-xs tracking-widest italic border-b border-gray-700 pb-2">Regras de Ouro Técnicas</h4>
+                <ul class="list-disc pl-4 space-y-1 text-xs">
+                    <li><b>Movimentos Lineares:</b> Nunca limpe em círculos. Sentido único ou em "S".</li>
+                    <li><b>Varredura Úmida:</b> Proibido o uso de vassoura seca em áreas internas.</li>
+                    <li><b>Troca de Fase:</b> Dobre o pano em 4 partes. Use faces limpas sucessivamente.</li>
+                    <li><b>Sinalização:</b> O uso do EPC (Placa) é obrigatório durante todo o processo.</li>
+                </ul>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Botão Imprimir -->
+    <div class="max-w-6xl mx-auto mt-6 no-print flex justify-end">
+        <button onclick="window.print()" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-6 rounded-lg shadow-md transition-all flex items-center gap-2">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M5 4v3H4a2 2 0 00-2 2v3a2 2 0 002 2h1v2a2 2 0 002 2h6a2 2 0 002-2v-2h1a2 2 0 002-2V9a2 2 0 00-2-2h-1V4a2 2 0 00-2-2H7a2 2 0 00-2 2zm8 0H7v3h6V4zm0 8H7v4h6v-4z" clip-rule="evenodd" />
+            </svg>
+            Imprimir Cronograma
+        </button>
+    </div>
+
+</body>
+</html>
